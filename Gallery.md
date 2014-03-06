@@ -19,7 +19,7 @@
 # CSS
 ![](http://imgur.com/v5DWYd0.png)
 ![](http://imgur.com/RaWyn2R.png)
-# CofeeScript
+# CoffeeScript
 ![](http://imgur.com/FV0r37D.png)
 ![](http://imgur.com/gRoZQBD.png)
 # Clojure
