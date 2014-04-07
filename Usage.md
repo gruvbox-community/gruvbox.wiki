@@ -1,6 +1,3 @@
-Usage
------
-
 gruvbox comes in two modes, dark and light. To toggle between them with F5 you can add these to your .vimrc:
 
 	map <silent> <F5> :call gruvbox#bg_toggle()<CR>
