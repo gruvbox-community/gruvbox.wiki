@@ -1,4 +1,4 @@
-sage
+Usage
 -----
 
 gruvbox comes in two modes, dark and light. To toggle between them with F5 you can add these to your .vimrc:
