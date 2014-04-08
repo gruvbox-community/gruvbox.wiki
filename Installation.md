@@ -13,4 +13,4 @@ Then add the line `colorscheme gruvbox` to your .vimrc file, and restart vim.
 
 If you're using GUI version of vim that should be enough. Otherwise let me guide through the hell of [terminal specific issues](https://github.com/morhetz/gruvbox/wiki/Terminal-specific).
 
-Refer [Usage page](https://github.com/morhetz/gruvbox/wiki/Usage) on dark and light themes switching and and cursor inversions.
+Refer [Usage page](https://github.com/morhetz/gruvbox/wiki/Usage) on dark and light themes switching and cursor inversions.
