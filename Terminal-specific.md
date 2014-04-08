@@ -37,7 +37,7 @@ This is a loose solution as you should set gruvbox as your terminal colorscheme 
 let g:gruvbox_termcolors=16
 ```
 This way gruvbox would pick base colors right from your terminal colorscheme. Refer [color.table](https://github.com/morhetz/gruvbox-generalized/blob/master/color.table) for gruvbox ↔ termcolors correlation.
-Next thing you'd need is gruvbox terminal colorscheme. You could pick both dark and light Xresources versions from [gruvbox-generalized](https://github.com/morhetz/gruvbox-generalized/tree/master/xresources) repo.
+Next thing you'd need is gruvbox terminal colorscheme. You could pick both dark and light Xresources versions from [gruvbox-generalized](https://github.com/morhetz/gruvbox-generalized/tree/master/xresources) repo. iTerm2 colorschemes are also [there](https://github.com/morhetz/gruvbox-generalized/tree/master/iterm2).
 
 ##### c. urxvt-256-xresources
 
