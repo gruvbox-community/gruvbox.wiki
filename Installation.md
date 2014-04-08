@@ -9,4 +9,6 @@ First of all let's start with basics. Pick your favorite plugin manager: [Pathog
 - vim-plug
   + Add `Plug 'morhetz/gruvbox'` to your .vimrc and run `:PlugInstall`
 
+Then add the line `colorscheme gruvbox` to your .vimrc file, and restart vim.
+
 If you're using GUI version of vim that should be enough. Otherwise let me guide through the hell of [terminal specific issues](https://github.com/morhetz/gruvbox/wiki/Terminal-specific).
