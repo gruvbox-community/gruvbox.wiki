@@ -58,10 +58,6 @@ default: `0`
 Functions
 ---------
 
-### gruvbox#bg_toggle()
-
-(...)
-
 ### gruvbox#invert_signs_toggle()
 
 (...)
