@@ -36,7 +36,7 @@ Changes sign column background color. Possible values are any of gruvbox palette
 default: `dark1`
 
 ### g:gruvbox_vert_split
-Changes vertical background color. Possible values are any of gruvbox palette.  
+Changes vertical split background color. Possible values are any of gruvbox palette.  
 default: `dark2`
 
 ### g:gruvbox_italicize_comments
