@@ -30,6 +30,8 @@ or, using osx-iterm version:
 ```
 where `~/.vim/bundle/` is your preferred plugin manager bundles installation path
 
+**Edit**: Doesn't work at Konsole, see [issue #35](https://github.com/morhetz/gruvbox/issues/35).
+
 ##### b. terminal 16-color base colorscheme
 
 This is a loose solution as you should set gruvbox as your terminal colorscheme and only 10 main colors of the whole gruvbox palette would be overloaded. But in the case of troubles with gruvbox-shellscript this is the only way to get precise colors at the terminal. First of all, let's define `g:gruvbox_termcolors` option at your .vimrc:
