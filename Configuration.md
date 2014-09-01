@@ -23,8 +23,16 @@ default: `256`
 
 [4]: https://github.com/morhetz/gruvbox/issues/4
 
-### g:gruvbox_contrast
+### [DEPRECATED] g:gruvbox_contrast
 Possible values are `soft`, `medium` and `hard`.  
+default: `medium`
+
+### g:gruvbox_contrast_dark
+Changes dark mode contrast. Overrides `g:gruvbox_contrast` option. Possible values are `soft`, `medium` and `hard`.  
+default: `medium`
+
+### g:gruvbox_contrast_light
+Changes light mode contrast. Overrides `g:gruvbox_contrast` option. Possible values are `soft`, `medium` and `hard`.  
 default: `medium`
 
 ### g:gruvbox_hls_cursor
