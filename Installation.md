@@ -11,6 +11,6 @@ First of all let's start with basics. Pick your favorite plugin manager: [Pathog
 
 Then add the line `colorscheme gruvbox` to your .vimrc file, and restart vim.
 
-If you're using GUI version of vim that should be enough. Otherwise let me guide through the hell of [terminal specific issues](https://github.com/morhetz/gruvbox/wiki/Terminal-specific).
+If you're using GUI version of vim that should be enough. Otherwise let me guide you through the hell of [terminal specific issues](https://github.com/morhetz/gruvbox/wiki/Terminal-specific).
 
 Refer [Usage page](https://github.com/morhetz/gruvbox/wiki/Usage) on dark and light themes switching and cursor inversions.
