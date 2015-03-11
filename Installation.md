@@ -3,7 +3,7 @@ First of all let's start with basics. Pick your favorite plugin manager: [Pathog
 - Pathogen
   + `git clone https://github.com/morhetz/gruvbox.git ~/.vim/bundle/gruvbox`  
 - Vundle
-  + Add `Bundle 'morhetz/gruvbox'` to your .vimrc and run `:VundleInstall`
+  + Add `Plugin 'morhetz/gruvbox'` to your .vimrc and run `:PluginInstall`
 - NeoBundle
   + Add `NeoBundle 'morhetz/gruvbox'` to your .vimrc and run `:NeoBundleInstall`
 - vim-plug
