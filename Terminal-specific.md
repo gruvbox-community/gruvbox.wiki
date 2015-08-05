@@ -1,4 +1,4 @@
-If you're using GUI version of vim that should be enough. Otherwise let me guide through the hell of terminal specific issues.
+If you're using GUI version of vim that should be enough. Otherwise let me guide you through the hell of terminal specific issues.
 
 First of all you should check this screenshot, as how it **shouldn't** look:
 ![Screenshot](https://camo.githubusercontent.com/26c7f6f2495059d00675afe881d2e4709f0801ad/68747470733a2f2f662e636c6f75642e6769746875622e636f6d2f6173736574732f323331343037342f313236323431302f37326165323337362d326333652d313165332d383330622d3063363235376434656462362e706e67)
