@@ -20,7 +20,7 @@ Gruvbox contains shellscript ([default](https://github.com/morhetz/gruvbox/blob/
 ```
 source "$HOME/.vim/bundle/gruvbox/gruvbox_256palette.sh"
 ```
-or, using version for old iTerm2 < 2.9 (modern iTerm builds are compatible with `no-osx` script):
+or, using version for *old iTerm2 < 2.9* (modern iTerm builds are compatible with `no-osx` script):
 ```
 source "$HOME/.vim/bundle/gruvbox/gruvbox_256palette_osx.sh"
 ```
