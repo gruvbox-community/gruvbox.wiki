@@ -19,8 +19,11 @@ There are four possible ways to get right colors at the terminal:
 ##### 0. (Recommended) NVIM_TUI_ENABLE_TRUE_COLOR=1
 Neovim supports true color terminal out of the box with just a single environment variable. No workarounds anymore.
 Be sure to check related sources first:
+
 [Neovim + Item2 + Truecolor = Awesome](https://medium.com/@ericclifford/neovim-item2-truecolor-awesome-70b975516849)
+
 [True colour (24 bit) with Neovim, tmux and iTerm2](https://chris.chowie.net/2015/04/19/True-colour-with-neovim-tmux-and-iterm2/)
+
 [Neovim Gets True Color Support in the Terminal](https://www.reddit.com/r/vim/comments/2zpqg2/neovim_gets_true_color_support_in_the_terminal/)
 
 ##### a. 256-color gruvbox palette shellscript
