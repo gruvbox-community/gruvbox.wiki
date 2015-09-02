@@ -41,15 +41,15 @@ default: `orange`
 
 ### g:gruvbox_sign_column
 Changes sign column background color. Possible values are any of gruvbox palette.  
-default: `dark1`
+default: `bg1`
 
 ### g:gruvbox_color_column
 Changes color column background color. Possible values are any of gruvbox palette.  
-default: `dark1`
+default: `bg1`
 
 ### g:gruvbox_vert_split
 Changes vertical split background color. Possible values are any of gruvbox palette.  
-default: `dark2`
+default: `bg2`
 
 ### g:gruvbox_italicize_comments
 Enables italic for comments.  
