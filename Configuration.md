@@ -7,7 +7,7 @@ default: `1`
 
 ### g:gruvbox_italic
 Enables italic text.  
-default: `1`
+default: gui `1`, term `0`
 
 ### g:gruvbox_underline
 Enables underlined text.  
