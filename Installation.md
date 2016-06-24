@@ -9,7 +9,7 @@ First of all let's start with basics. Pick your favorite plugin manager: [Pathog
 - NeoBundle
   + Add `NeoBundle 'morhetz/gruvbox'` to your .vimrc and run `:NeoBundleInstall`
 - vim-plug
-  + Add `Plug 'morhetz/gruvbox'` to your .vimrc and run `:PlugInstall`
+  + Add `Plug 'morhetz/gruvbox'` to your .vimrc and run `:PluginInstall`
 
 Then add the line `colorscheme gruvbox` to your .vimrc file, and restart vim.
 
