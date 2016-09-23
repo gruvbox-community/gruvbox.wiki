@@ -49,7 +49,7 @@ default: `bg1`
 
 ### g:gruvbox_color_column
 Changes color column background color. Possible values are any of gruvbox palette.  
-default: `none`
+default: `bg1`
 
 ### g:gruvbox_vert_split
 Changes vertical split background color. Possible values are any of gruvbox palette.  
