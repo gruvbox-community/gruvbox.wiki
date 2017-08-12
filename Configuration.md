@@ -53,7 +53,7 @@ default: `bg1`
 
 ### g:gruvbox_vert_split
 Changes vertical split background color. Possible values are any of gruvbox palette.  
-default: `bg2`
+default: `bg0`
 
 ### g:gruvbox_italicize_comments
 Enables italic for comments.  
