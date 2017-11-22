@@ -1,5 +1,7 @@
 Options
 -------------
+In order to change these options, type `let g:gruvbox_(option) = (value)` in your vimrc.
+
 
 ### g:gruvbox_bold
 Enables bold text.  
