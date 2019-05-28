@@ -42,7 +42,7 @@ Changes cursor background while search is highlighted. Possible values are any o
 default: `orange`
 
 ### g:gruvbox_hls_highlight
-Changes search highlight color. Possible values are any of gruvbox palette.  
+Changes search highlight color foreground. Possible values are any of gruvbox palette.  
 default: `yellow`
 
 ### g:gruvbox_number_column
