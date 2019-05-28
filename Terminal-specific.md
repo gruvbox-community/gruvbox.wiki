@@ -8,7 +8,7 @@ First of all you should check this screenshot, as how it **shouldn't** look:
 Most terminals don't handle italics right so gruvbox disables italics for terminals by default. But if you're using urxvt or gnome-terminal you should try setting `let g:gruvbox_italic=1` *before* `colorscheme gruvbox` to enforce displaying italics
 
 #### 2. Colors are off
-By default gruvbox will act as usual 256-color theme, but colors wouldn't be that vivid due to limitations of 256-palette. Compare the **wrong** screenshot above with README preview or any from the [Gallery](https://github.com/morhetz/gruvbox/wiki/Gallery). The difference isn't edgy, but pretty visible enough (changes in red color and shades of gray should be most noticeable). You could run vim in terminal and GUI version side by side.
+By default gruvbox will act as usual 256-color theme, but colors wouldn't be that vivid due to limitations of 256-palette. Compare the **wrong** screenshot above with README preview or any from the [Gallery](https://github.com/gruvbox-community/gruvbox/wiki/Gallery). The difference isn't edgy, but pretty visible enough (changes in red color and shades of gray should be most noticeable). You could run vim in terminal and GUI version side by side.
 
 There are four possible ways to get right colors at the terminal:
 - using neovim/recent vim
@@ -27,7 +27,7 @@ Neovim and recent Vim support true color terminal out of the box with just a sin
 [Neovim Gets True Color Support in the Terminal](https://www.reddit.com/r/vim/comments/2zpqg2/neovim_gets_true_color_support_in_the_terminal/)
 
 ##### a. 256-color gruvbox palette shellscript
-Gruvbox contains shellscript ([default](https://github.com/morhetz/gruvbox/blob/master/gruvbox_256palette.sh) and [osx-iterm2](https://github.com/morhetz/gruvbox/blob/master/gruvbox_256palette_osx.sh) versions), which would overload system default 256-color palette with precise gruvbox colors. Try running terminal vim before and after executing this script to feel the difference. To avoid the necessity of reexecuting it each time you're opening terminal, you should start this script from .bashrc//.zshrc//.profile either like this:
+Gruvbox contains shellscript ([default](https://github.com/gruvbox-community/gruvbox/blob/master/gruvbox_256palette.sh) and [osx-iterm2](https://github.com/gruvbox-community/gruvbox/blob/master/gruvbox_256palette_osx.sh) versions), which would overload system default 256-color palette with precise gruvbox colors. Try running terminal vim before and after executing this script to feel the difference. To avoid the necessity of reexecuting it each time you're opening terminal, you should start this script from .bashrc//.zshrc//.profile either like this:
 ```
 source "$HOME/.vim/bundle/gruvbox/gruvbox_256palette.sh"
 ```
@@ -45,12 +45,12 @@ This is a loose solution as you should set gruvbox as your terminal colorscheme 
 ```
 let g:gruvbox_termcolors=16
 ```
-This way gruvbox would pick base colors right from your terminal colorscheme. Refer [color.table](https://github.com/morhetz/gruvbox-generalized/blob/master/color.table) for gruvbox ↔ termcolors correlation.
-Next thing you'd need is gruvbox terminal colorscheme. You could pick both dark and light Xresources versions from [gruvbox-generalized](https://github.com/morhetz/gruvbox-generalized/tree/master/xresources) repo. iTerm2 colorschemes are also [there](https://github.com/morhetz/gruvbox-generalized/tree/master/iterm2).
+This way gruvbox would pick base colors right from your terminal colorscheme. Refer [color.table](https://github.com/gruvbox-community/gruvbox-contrib/blob/master/color.table) for gruvbox ↔ termcolors correlation.
+Next thing you'd need is gruvbox terminal colorscheme. You could pick both dark and light Xresources versions from [gruvbox-generalized](https://github.com/gruvbox-community/gruvbox-contrib/tree/master/xresources) repo. iTerm2 colorschemes are also [there](https://github.com/gruvbox-community/gruvbox-contrib/tree/master/iterm2).
 
 ##### c. urxvt-256-xresources
 
-If you're on Arch Linux and using [urxvt-256-xresources](https://aur.archlinux.org/packages/rxvt-unicode-256xresources) you could try setting 256-color gruvbox palette at your Xresources same way as it's provided at [gruvbox-generalized](https://github.com/morhetz/gruvbox-generalized) repo. Take a look at [gruvbox-urxvt256.xresources](https://github.com/morhetz/gruvbox-generalized/blob/master/urxvt256/gruvbox-urxvt256.xresources) for details. This should do the same thing as gruvbox 256-color palette shellscript, but the result would be fixed to urxvt only.
+If you're on Arch Linux and using [urxvt-256-xresources](https://aur.archlinux.org/packages/rxvt-unicode-256xresources) you could try setting 256-color gruvbox palette at your Xresources same way as it's provided at [gruvbox-generalized](https://github.com/gruvbox-community/gruvbox-contrib) repo. Take a look at [gruvbox-urxvt256.xresources](https://github.com/gruvbox-community/gruvbox-contrib/blob/master/urxvt256/gruvbox-urxvt256.xresources) for details. This should do the same thing as gruvbox 256-color palette shellscript, but the result would be fixed to urxvt only.
 
 ### Troubleshooting
 #### 1. Effect of gruvbox_256palette.sh gets reset on Alt-Tab
