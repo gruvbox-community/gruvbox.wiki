@@ -85,6 +85,10 @@ default: `0`
 Inverts tabline highlights, providing distinguishable tabline-fill.  
 default: `0`
 
+### g:gruvbox_tabline_sel
+Changes the color of the currently selected tab foreground color. Possible values are any of gruvbox palette.  
+default: `green`
+
 ### g:gruvbox_improved_strings
 [Extrahighlighted strings](https://github.com/morhetz/gruvbox/pull/34#issue-40671836)  
 default: `0`
