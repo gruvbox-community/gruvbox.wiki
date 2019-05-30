@@ -31,13 +31,17 @@ Gruvbox contains shellscript ([default](https://github.com/gruvbox-community/gru
 ```
 source "$HOME/.vim/bundle/gruvbox/gruvbox_256palette.sh"
 ```
+If you are using [fish](https://fishshell.com/), simply run the script using bash in `$HOME/.config/fish/config.fish`:
+```
+bash "$HOME/.vim/bundle/gruvbox/gruvbox_256palette.sh"
+```
 or, using version for **old iTerm2 < 2.9** (modern iTerm builds are compatible with `no-osx` script):
 ```
 source "$HOME/.vim/bundle/gruvbox/gruvbox_256palette_osx.sh"
 ```
-where `$HOME/.vim/bundle/` is your preferred plugin manager bundles installation path
+where `$HOME/.vim/bundle/` is your preferred plugin manager bundles installation path.
 
-**Edit**: Doesn't work at Konsole, see [issue #35](https://github.com/morhetz/gruvbox/issues/35).
+This does not work with Konsole, see [issue #35](https://github.com/morhetz/gruvbox/issues/35).
 
 ##### b. terminal 16-color base colorscheme
 
