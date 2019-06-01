@@ -3,6 +3,78 @@ Options
 In order to change these options, type `let g:gruvbox_(option) = '(value)'` in your .vimrc (with quotes).
 
 
+### g:gruvbox_colors
+An dictionary containing overrides for colors in the palette.
+
+If a value in the dictionary is a string, it must be in hexidecimal rgb color format.
+It will overwrite the gui value of the palette color indicated by the key.
+
+If the value is a number, it must be between 0-255.
+It will overwrite the terminal color.
+
+If the value is a list, it must contain the gui color followed by the terminal color.
+It will replace both colors.
+
+Possible palette colors:
+  - `dark0_hard`
+  - `dark0`
+  - `dark0_soft`
+  - `dark1`
+  - `dark2`
+  - `dark3`
+  - `dark4`
+  - `dark4_256`
+  - `gray_245`
+  - `gray_244`
+  - `light0_hard`
+  - `light0`
+  - `light0_soft`
+  - `light1`
+  - `light2`
+  - `light3`
+  - `light4`
+  - `light4_256`
+  - `bright_red`
+  - `bright_green`
+  - `bright_yellow`
+  - `bright_blue`
+  - `bright_purple`
+  - `bright_aqua`
+  - `bright_orange`
+  - `neutral_red`
+  - `neutral_green`
+  - `neutral_yellow`
+  - `neutral_blue`
+  - `neutral_purple`
+  - `neutral_aqua`
+  - `neutral_orange`
+  - `faded_red`
+  - `faded_green`
+  - `faded_yellow`
+  - `faded_blue`
+  - `faded_purple`
+  - `faded_aqua`
+  - `faded_orange`
+  - `bg0`
+  - `bg1`
+  - `bg2`
+  - `bg3`
+  - `bg4`
+  - `gray`
+  - `fg0`
+  - `fg1`
+  - `fg2`
+  - `fg3`
+  - `fg4`
+  - `fg4_256`
+  - `red`
+  - `green`
+  - `yellow`
+  - `blue`
+  - `purple`
+  - `aqua`
+  - `orange`
+
 ### g:gruvbox_bold
 Enables bold text.  
 default: `1`
