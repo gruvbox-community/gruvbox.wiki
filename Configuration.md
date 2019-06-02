@@ -92,10 +92,11 @@ Enables undercurled text.
 default: `1`
 
 ### g:gruvbox_termcolors
-Uses 256-color palette (suitable to pair with gruvbox-palette shell script). If you're dissatisfied with that, set option value to `16` to fallback base colors to your terminal palette. Refer [†][4] for details.  
+Uses 256-color palette (suitable to pair with gruvbox-palette shell script). If you're dissatisfied with that, set option value to `16` to fallback base colors to your terminal palette. Refer [here][4] [and here][5] for details.  
 default: `256`
 
 [4]: https://github.com/morhetz/gruvbox/issues/4
+[5]: https://github.com/morhetz/gruvbox/issues/130
 
 ### [DEPRECATED] g:gruvbox_contrast
 Possible values are `soft`, `medium` and `hard`.  
