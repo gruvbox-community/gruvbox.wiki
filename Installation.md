@@ -22,4 +22,4 @@ Refer [Usage page](https://github.com/gruvbox-community/gruvbox/wiki/Usage) on d
 
 # Arch Linux / Manjaro Linux
 
-The vim and vim-airline gruvbox color schemes are available from the AUR as [vim-gruvbox-git](https://aur.archlinux.org/packages/vim-gruvbox-git/) and [vim-airline-gruvbox-git](https://aur.archlinux.org/packages/vim-airline-gruvbox-git/), respectively.
+The vim and vim-airline gruvbox color schemes are available from the AUR as [vim-gruvbox-community](https://aur.archlinux.org/packages/vim-gruvbox-community/) and [vim-airline-gruvbox-git](https://aur.archlinux.org/packages/vim-airline-gruvbox-git/), respectively.
