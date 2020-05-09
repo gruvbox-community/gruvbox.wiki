@@ -1,6 +1,7 @@
 Options
 -------------
 In order to change these options, type `let g:gruvbox_(option) = '(value)'` in your .vimrc (with quotes).
+All settings *must* go before the command `colorscheme gruvbox`.
 
 
 ### g:gruvbox_colors
