@@ -135,6 +135,10 @@ default: `bg1`
 Changes vertical split background color. Possible values are any of gruvbox palette.  
 default: `bg0`
 
+### g:gruvbox_cursorline
+Changes cursorline background color. Possible values are any of gruvbox palette.  
+default: `bg1`
+
 ### g:gruvbox_italicize_comments
 Enables italic for comments.  
 default: `1`
